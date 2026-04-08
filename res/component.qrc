@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/MyComponent">
+        <file>data/data.txt</file>
+    </qresource>
+</RCC>
